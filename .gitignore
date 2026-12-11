@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Нууц мэдээлэл — .env.example-ээс бусдыг оруулахгүй
+.env
+.env.local
+.env.production
+.env.*.local
+*.pem
+
+# Build
+.next/
+out/
+dist/
+build/
+
+# Log
+*.log
+npm-debug.log*
+
+# MongoDB dump, экспорт (Лаб 8) — repository-д биш, тусдаа нөөцөнд
+dump/
+backup_*.json
+students_public.json
+students_export.csv
+
+# OS, editor
+.DS_Store
+Thumbs.db
+.vscode/

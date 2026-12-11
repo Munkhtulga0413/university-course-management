@@ -1,0 +1,12 @@
+ [ 
+    { 
+        "id": 1, 
+        "code": "IT", 
+        "name": "Informatics" 
+    }, 
+    { 
+        "id": 2, 
+        "code": "MA", 
+        "name": "Mathematics" 
+    } 
+]

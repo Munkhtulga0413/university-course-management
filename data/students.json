@@ -1,0 +1,50 @@
+[
+  {
+    "id": 2,
+    "code": "ST2025002",
+    "firstName": "Болор",
+    "lastName": "Чинбат",
+    "email": "bolor@example.com"
+  },
+  {
+    "id": 3,
+    "code": "ST2025003",
+    "firstName": "Тулга",
+    "lastName": "Бат",
+    "email": "tulga2012@gmail.com"
+  },
+  {
+    "id": 4,
+    "code": "ST2025004",
+    "firstName": "Дорж",
+    "lastName": "Батбаатар",
+    "email": "b.dorj2@gmail.com"
+  },
+  {
+    "id": 5,
+    "code": "ST2025005",
+    "firstName": "Төгсболд",
+    "lastName": "Амарсайхан",
+    "email": "tugs10@gmail.com"
+  },
+  {
+    "id": 6,
+    "code": "ST2025006",
+    "firstName": "Очирхүү",
+    "lastName": "Сүхбат",
+    "email": "ochiroo10@gmail.com"
+  },
+  {
+    "id": 7,
+    "code": "ST2025007",
+    "firstName": "Золзаяа",
+    "lastName": "Баяр",
+    "email": "zol@gmail.com"
+  },
+  {
+    "id": 8,
+    "firstName": "Номин",
+    "lastName": "Бат",
+    "email": "nomin99@example.com"
+  }
+]

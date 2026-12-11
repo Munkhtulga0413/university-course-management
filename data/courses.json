@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "code": "M.SW327",
+    "name": "Web Programming",
+    "credits": 3,
+    "departmentId": 1,
+    "teacherId": 1,
+    "roomId": 1
+  },
+  {
+    "id": 2,
+    "code": "M.SW324",
+    "name": "Database",
+    "credits": 2,
+    "departmentId": 1,
+    "teacherId": 2,
+    "roomId": 2
+  },
+  {
+    "id": 3,
+    "code": "M.SW323",
+    "name": "Mobile Programming",
+    "credits": 3,
+    "departmentId": 1,
+    "teacherId": 1,
+    "roomId": 3
+  },
+  {
+    "id": 4,
+    "code": "M.SW321",
+    "name": "Algoritm",
+    "credits": 4,
+    "departmentId": 2,
+    "teacherId": 2,
+    "roomId": 1
+  },
+  {
+    "id": 5,
+    "code": "M.SW322",
+    "name": "Software Engineering",
+    "credits": 3,
+    "departmentId": 1,
+    "teacherId": 1,
+    "roomId": 2
+  },
+  {
+    "id": 6,
+    "code": "M.SW326",
+    "name": "gar_utas",
+    "credits": 3,
+    "departmentId": 1,
+    "teacherId": 2,
+    "roomId": 3
+  }
+]

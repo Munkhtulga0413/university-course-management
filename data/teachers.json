@@ -1,0 +1,16 @@
+[ 
+    { 
+        "id": 1, 
+        "firstName": "Ulambayar", 
+        "lastName": "Turtogtokh", 
+        "email": "ulambayar@msue.edu.mn", 
+        "departmentId": 1 
+    }, 
+    { 
+        "id": 2, 
+        "firstName": "Urtnasan", 
+        "lastName": "Gantogtokh", 
+        "email": "urtnasan@msue.edu.mn", 
+        "departmentId": 1 
+    } 
+]

@@ -1,0 +1,343 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+/* =========================================================
+   Dashboard загвар — page.js-ийг өөрчлөхгүйгээр
+   main:not(.page-main):has(section) = зөвхөн Dashboard хуудсанд үйлчилнэ
+   ========================================================= */
+
+body:has(main section) {
+  background: #f4f6fa !important;
+}
+
+main:not(.page-main):has(section) {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 32px 24px !important;
+  color: #1f2333;
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+/* ---------- Толгой хэсэг ---------- */
+main:not(.page-main):has(section) > div:first-child {
+  background: linear-gradient(135deg, #1e2a4a, #2c3d68);
+  color: #fff;
+  padding: 22px 26px;
+  border-radius: 14px;
+  margin-bottom: 8px;
+  box-shadow: 0 8px 24px rgba(30, 42, 74, 0.18);
+}
+
+main:not(.page-main):has(section) > div:first-child h1 {
+  font-size: 24px !important;
+  font-weight: 700;
+  margin: 0;
+}
+
+main:not(.page-main):has(section) > div:first-child p {
+  margin: 4px 0 0;
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+main:not(.page-main):has(section) > div:first-child button {
+  padding: 8px 18px !important;
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+main:not(.page-main):has(section) > div:first-child button:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* ---------- Алдаа / амжилтын мэдэгдэл ---------- */
+main:not(.page-main):has(section) > p {
+  margin-top: 16px !important;
+  padding: 12px 16px;
+  border: 1px solid currentColor;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 14px;
+}
+
+/* ---------- Хэсэг бүр карт болно ---------- */
+main:not(.page-main):has(section) section {
+  background: #fff;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 14px;
+  padding: 20px 22px !important;
+  margin-top: 20px !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+main:not(.page-main):has(section) section h2 {
+  font-size: 17px !important;
+  font-weight: 600;
+  margin: 0 0 14px;
+  padding-left: 10px;
+  border-left: 4px solid #f5b041;
+}
+
+/* ---------- Формууд ---------- */
+main:not(.page-main):has(section) form {
+  background: #f7f8fb;
+  padding: 14px;
+  border-radius: 10px;
+  margin: 0 0 14px !important;
+  gap: 10px !important;
+  flex-wrap: wrap;
+}
+
+main:not(.page-main):has(section) input {
+  padding: 10px 12px !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 8px !important;
+  font-size: 14px;
+  background: #fff;
+  color: #1f2333;
+}
+
+main:not(.page-main):has(section) input:focus {
+  outline: none;
+  border-color: #1e2a4a !important;
+  box-shadow: 0 0 0 3px rgba(30, 42, 74, 0.12);
+}
+
+main:not(.page-main):has(section) form button {
+  padding: 10px 20px !important;
+  background: #1e2a4a !important;
+  color: #fff;
+  border: none;
+  border-radius: 8px !important;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+main:not(.page-main):has(section) form button:hover {
+  background: #2c3d68 !important;
+}
+
+/* ---------- Жагсаалтууд ---------- */
+main:not(.page-main):has(section) ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border: 1px solid #eef0f4;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+main:not(.page-main):has(section) li {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 12px 16px;
+  margin: 0 !important;
+  border-bottom: 1px solid #eef0f4;
+  font-size: 15px;
+}
+
+main:not(.page-main):has(section) li:last-child {
+  border-bottom: none;
+}
+
+main:not(.page-main):has(section) li:nth-child(even) {
+  background: #fafbfc;
+}
+
+main:not(.page-main):has(section) li:hover {
+  background: #f1f4fa;
+}
+
+/* Засах / Устгах товчнууд баруун тийш шахагдана.
+   Өнгө нь page.js-ийн inline өнгөөр (цэнхэр, улаан) үлдэнэ */
+main:not(.page-main):has(section) li > button {
+  margin-left: 6px !important;
+  padding: 4px 12px;
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  opacity: 0.85;
+}
+
+main:not(.page-main):has(section) li > button:first-of-type {
+  margin-left: auto !important;
+}
+
+main:not(.page-main):has(section) li > button:hover {
+  opacity: 1;
+  background: rgba(0, 0, 0, 0.03);
+}
+
+/* Засварлах горим дахь жижиг талбарууд */
+main:not(.page-main):has(section) li input {
+  padding: 6px 8px !important;
+}
+
+main:not(.page-main):has(section) li span button {
+  padding: 4px 10px;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  font-size: 13px;
+}
+/* ---------- Header ---------- */
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  background: #1e2a4a;
+  color: #fff;
+  padding: 14px 28px;
+}
+.app-brand { display: flex; align-items: center; gap: 10px; font-weight: 600; }
+.app-logo {
+  width: 30px; height: 30px; border-radius: 8px;
+  background: #f5b041; color: #1e2a4a;
+  display: grid; place-items: center; font-weight: 800;
+}
+.app-nav { display: flex; gap: 4px; flex-wrap: wrap; }
+.app-nav a {
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: none;
+  padding: 6px 14px;
+  border-radius: 7px;
+  font-size: 14px;
+}
+.app-nav a:hover { background: rgba(255, 255, 255, 0.1); color: #fff; }
+.app-nav a.active { background: #f5b041; color: #1e2a4a; font-weight: 600; }
+
+/* ---------- Хуудасны layout ---------- */
+.page-layout {
+  display: grid;
+  grid-template-columns: 1fr 260px;
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 28px 24px;
+}
+.page-main h1 { font-size: 24px; font-weight: 700; margin-bottom: 16px; }
+.app-sidebar {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 18px;
+  height: fit-content;
+  font-size: 14px;
+  color: #4b5563;
+}
+.app-sidebar h3 { font-size: 15px; font-weight: 600; color: #1f2333; margin-bottom: 8px; }
+
+@media (max-width: 760px) {
+  .page-layout { grid-template-columns: 1fr; }
+}
+.simple-list { list-style: none; padding: 0; border: 1px solid #e5e7eb; border-radius: 10px; overflow: hidden; }
+.simple-list li { padding: 12px 16px; border-bottom: 1px solid #eef0f4; background: #fff; }
+.simple-list li:last-child { border-bottom: none; }
+.code-tag { font-family: var(--font-geist-mono), monospace; font-size: 12.5px; background: #eef1f7; color: #1e2a4a; padding: 2px 8px; border-radius: 5px; margin-right: 8px; }
+.welcome-box { background: #f7f8fb; padding: 16px; border-radius: 10px; margin: 16px 0; }
+.welcome-box input { padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; width: 100%; max-width: 320px; }
+.welcome-box p { margin-top: 10px; font-weight: 500; }
+.card-box { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; margin-bottom: 20px; }
+.card-box h2 { font-size: 17px; font-weight: 600; margin-bottom: 14px; }
+.search-bar { display: flex; gap: 8px; }
+.search-bar input { flex: 1; padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; }
+.search-bar input:focus { outline: none; border-color: #1e2a4a; box-shadow: 0 0 0 3px rgba(30,42,74,.12); }
+.search-bar button { padding: 10px 16px; border: 1px solid #d1d5db; background: #fff; border-radius: 8px; cursor: pointer; }
+.search-bar button:disabled { opacity: .5; cursor: not-allowed; }
+.muted-text { font-size: 13px; color: #6b7280; margin: 10px 0; }
+.empty-text { padding: 20px; text-align: center; color: #9ca3af; }
+.chip-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { padding: 7px 14px; border: 1px solid #d1d5db; background: #fff; border-radius: 999px; font-size: 14px; cursor: pointer; }
+.chip:hover { border-color: #1e2a4a; }
+.chip.active { background: #1e2a4a; color: #fff; border-color: #1e2a4a; }
+.detail-card { margin-top: 16px; padding: 16px; background: #f7f8fb; border-left: 4px solid #f5b041; border-radius: 8px; }
+.detail-card h3 { font-size: 16px; font-weight: 600; margin-bottom: 8px; }
+.detail-card p { font-size: 14px; margin: 4px 0; }
+.link-btn { margin-top: 8px; background: none; border: none; color: #1d4ed8; cursor: pointer; padding: 0; }
+.state-box { padding: 20px; background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; text-align: center; color: #4b5563; }
+.state-box.error { background: #fef2f2; border-color: #fecaca; color: #b42318; }
+.app-sidebar p { margin: 4px 0; }
+
+/* ---------- Дасгал №4: UserContext ---------- */
+.app-user { display: flex; align-items: center; gap: 10px; }
+.user-info { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+.role-badge { padding: 2px 10px; border-radius: 999px; font-size: 11px; font-weight: 700; text-transform: uppercase; }
+.role-admin   { background: #fde2e1; color: #b42318; }
+.role-teacher { background: #dbeafe; color: #1d4ed8; }
+.role-student { background: #dcfce7; color: #15803d; }
+.header-logout, .header-login { background: transparent; border: 1px solid rgba(255,255,255,.35); color: #fff; padding: 5px 12px; border-radius: 7px; font-size: 13px; cursor: pointer; text-decoration: none; }
+.header-logout:hover, .header-login:hover { background: rgba(255,255,255,.1); }
+.course-actions { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; }
+.btn-primary { padding: 9px 16px; background: #1e2a4a; color: #fff; border: none; border-radius: 8px; font-weight: 600; cursor: pointer; }
+.btn-danger { padding: 9px 16px; background: #fff; color: #b42318; border: 1px solid #fecaca; border-radius: 8px; font-weight: 600; cursor: pointer; }
+
+/* ---------- Дасгал №5: Performance ---------- */
+.perf-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-bottom: 8px; }
+.perf-controls label { display: flex; align-items: center; gap: 6px; font-size: 14px; cursor: pointer; }
+.perf-clear { padding: 9px 14px; border: 1px solid #d1d5db; background: #fff; border-radius: 8px; cursor: pointer; }
+.perf-item { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.perf-item.selected { background: #fff8e6 !important; }
+.perf-item button { padding: 5px 12px; border: 1px solid #d1d5db; background: #fff; border-radius: 6px; font-size: 13px; cursor: pointer; }
+.perf-item.selected button { border-color: #f5b041; color: #92400e; font-weight: 600; }
+
+/* ---------- Дасгал №6: Caching, next/image ---------- */
+.banner-box { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; margin-bottom: 20px; }
+.banner-box h2 { font-size: 17px; font-weight: 600; margin-bottom: 12px; }
+.banner-box img { border-radius: 10px; display: block; }
+.banner-box .muted-text { margin-bottom: 0; }
+.cache-tag { font-family: var(--font-geist-mono), monospace; font-size: 11px; font-weight: 500; background: #fff8e6; color: #92400e; border: 1px solid #f5d39a; padding: 2px 8px; border-radius: 6px; margin-left: 8px; vertical-align: middle; }
+.img-switch { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; font-size: 14px; color: #4b5563; }
+.img-switch a { padding: 6px 12px; border: 1px solid #d1d5db; border-radius: 999px; color: #1f2333; text-decoration: none; background: #fff; }
+.img-switch a.active { background: #1e2a4a; color: #fff; border-color: #1e2a4a; }
+
+/* ---------- Дасгал №7: Тайлан, график ---------- */
+.report-box { margin-top: 4px; }
+.report-box h2 { font-size: 16px; font-weight: 600; margin-bottom: 12px; }
+.report-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin-bottom: 16px; }
+.report-stats div { background: #f7f8fb; border-left: 4px solid #f5b041; border-radius: 8px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; }
+.report-stats span { font-size: 12.5px; color: #6b7280; }
+.report-stats b { font-size: 24px; color: #1e2a4a; }
+.report-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.report-table th { text-align: left; font-size: 12px; color: #6b7280; text-transform: uppercase; padding: 8px 12px; background: #fafbfc; }
+.report-table td { padding: 10px 12px; border-top: 1px solid #eef0f4; }
+.chart { display: flex; flex-direction: column; gap: 10px; }
+.chart-row { display: grid; grid-template-columns: 160px 1fr 32px; align-items: center; gap: 10px; font-size: 14px; }
+.chart-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.chart-track { background: #eef1f7; border-radius: 999px; height: 14px; overflow: hidden; }
+.chart-bar { background: linear-gradient(90deg, #1e2a4a, #2c3d68); height: 100%; border-radius: 999px; }
+.chart-value { text-align: right; font-weight: 600; color: #1e2a4a; }
+@media (max-width: 560px) { .chart-row { grid-template-columns: 100px 1fr 28px; } }

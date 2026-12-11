@@ -1,0 +1,39 @@
+# Backend + MongoDB-г хамтад нь ажиллуулах
+#   docker compose up -d --build
+# JWT_SECRET-ийг .env файлаас (эсвэл shell-ээс) уншина.
+
+services:
+  mongodb:
+    image: mongo:8
+    container_name: university-mongo
+    restart: unless-stopped
+    volumes:
+      - mongo_data:/data/db
+    # Лабораторид host-оос Compass-аар харах бол 27018 портоор нээнэ
+    # (27017 нь локал MongoDB service-тэй давхцахгүйн тулд)
+    ports:
+      - "127.0.0.1:27018:27017"
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build: .
+    image: university-api
+    container_name: university-api
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: 3000
+      MONGODB_URI: mongodb://mongodb:27017/university_course_management
+      JWT_SECRET: ${JWT_SECRET:-change-this-secret-in-production}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:3001}
+    depends_on:
+      mongodb:
+        condition: service_healthy
+
+volumes:
+  mongo_data:

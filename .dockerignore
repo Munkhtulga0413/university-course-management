@@ -1,0 +1,27 @@
+# Image-д орох шаардлагагүй
+node_modules
+npm-debug.log
+*.log
+
+# Нууц мэдээлэл — image-д хэзээ ч хуулахгүй, runtime-д environment-оор өгнө
+.env
+.env.*
+!.env.example
+
+# Frontend тусдаа (Vercel-д) байрлана
+frontend
+
+# Git, editor, Docker
+.git
+.gitignore
+.vscode
+Dockerfile
+.dockerignore
+compose.yaml
+
+# MongoDB dump, экспорт, тайлан
+dump
+reports
+*.csv
+backup_*.json
+students_public.json
