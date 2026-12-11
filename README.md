@@ -88,3 +88,6 @@ API: http://localhost:3000/api/health · Swagger: http://localhost:3000/api-docs
 
 Бүх endpoint `/api`-аар эхэлнэ: `auth`, `courses`, `students`, `teachers`, `departments`, `rooms`, `health`.
 Дэлгэрэнгүйг Swagger UI-аас (`/api-docs`) харна.
+
+## Зохиогч
+Мөнхтулга — М.SW322 лабораторийн ажил
