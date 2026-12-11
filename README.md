@@ -95,3 +95,4 @@ API: http://localhost:3000/api/health · Swagger: http://localhost:3000/api-docs
 - `GET /api/students?search=болор` — нэр, овог, кодоор хайх
 - `GET /api/students?page=1&limit=5` — хуудаслах
 - Давхардсан code эсвэл email → `409 Conflict`
+- Хамгаалалт: JWT токен + эрх (admin, teacher, student)
